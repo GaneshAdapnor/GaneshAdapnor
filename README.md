@@ -17,7 +17,7 @@
 
 <img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-- 🎓 BE in **Artificial Intelligence & Machine Learning** (CGPA: 8.12)  
+- 🎓 BE in **Artificial Intelligence & Machine Learning** (CGPA: 8.42)  
 - 💼 Former **AI/ML Developer Intern** — improved ML system performance by **40–45%**  
 - 🔭 Currently building a **RAG PDF Question-Answering System** using **FAISS + LangChain + Gemini**  
 - 🌱 Learning **MLOps, Docker, CI/CD & Deployment Pipelines**  
