@@ -1,147 +1,218 @@
 <div align="center">
 
-# 👋 Hi, I'm Ganesh Adapnor  
-### 🚀 AI/ML Engineer | Deep Learning | Computer Vision | NLP | Full-Stack Developer (MERN + Java)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:2563eb,100:06b6d4&height=220&section=header&text=Ganesh%20Adapnor&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20AI&descAlignY=58&descSize=18" width="100%"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ComingSoon-blue?style=for-the-badge)]()  
-[![Email](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gadapnor@gmail.com)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ganesh-adapnor)
+# Hi, I'm Ganesh Adapnor 👋
 
-<img src="https://komarev.com/ghpvc/?username=GaneshAdapnor&label=Profile+Views&color=0e75b6&style=flat-square" alt="profile views"/>
+### AI Engineer | Generative AI | Agentic AI | LLM Engineering
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+Engineer;Building+Production-Ready+RAG+Systems;Agentic+AI+%7C+LLM+Orchestration;MCP+%7C+Microservices+%7C+AI+Agents" alt="Typing SVG"/>
+
+<br/>
+
+<a href="https://github.com/GaneshAdapnor">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://linkedin.com/in/ganesh-adapnor">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:gadapnor@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=GaneshAdapnor&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
 ---
 
-# 💫 About Me
+## 👨‍💻 About Me
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+I'm an **AI Engineer** passionate about building intelligent applications, scalable AI systems, and next-generation LLM-powered products.
 
-- 🎓 BE in **Artificial Intelligence & Machine Learning** (CGPA: 8.42)  
-- 💼 Former **AI/ML Developer Intern** — improved ML system performance by **40–45%**  
-- 🔭 Currently building a **RAG PDF Question-Answering System** using **FAISS + LangChain + Gemini**  
-- 🌱 Learning **MLOps, Docker, CI/CD & Deployment Pipelines**  
-- 🤖 Passionate about **Deep Learning, NLP, Generative AI & Computer Vision**  
-- 👯 Open to collaborating on **AI Research & Real-Time Vision Projects**  
-- 💬 Ask me about **Python, AI/ML, NLP, YOLO, RAG, Deep Learning**  
-- ⚡ Fun fact: I love turning ideas into real AI products 🚀
+My experience includes developing production-grade RAG pipelines, engineering AI agent harnesses, integrating multiple LLM providers, and building AI-powered microservices.
+
+- 🎓 B.E. in Artificial Intelligence & Machine Learning — **CGPA 8.42**
+- 💼 AI Engineer experience at **Vyas LDM**
+- 🤖 Generative AI, Agentic AI, and LLM Engineering
+- 🧠 Production RAG pipelines and AI agent harness engineering
+- 🔗 MCP, LangChain, LangGraph, and LLM integrations
+- ⚙️ Python, FastAPI, Go, and microservices
+- ☁️ Cloud infrastructure, Docker, AWS, and CI/CD
+
+**Recently completed:** A RAG PDF Question-Answering System using Python, LangChain, FAISS, and Google Gemini.
 
 ---
 
-# 🌐 Connect With Me
+## 💼 Experience
 
-<p align="center">
+### AI Engineer — Vyas LDM
+**October 2025 – October 2026**
+
+- Developed production RAG pipelines using PostgreSQL, pgvector, and VoyageAI embeddings.
+- Implemented organization-level and user-level data isolation.
+- Engineered AI agent harness components across orchestration, RAG, research, and tool calling.
+- Built LLM-powered document classification and annotation pipelines.
+- Integrated Vertex AI OCR fallback for scanned legal documents.
+- Implemented multi-provider LLM orchestration using Anthropic, Cerebras, Gemini, Groq, and OpenRouter.
+- Developed MCP tools for legal research and matter planning.
+- Implemented session management, context handling, intent routing, and deterministic validation.
+- Built durable document-processing workflows using Restate with retries and validation.
+
+### Agentic AI Intern — Innomatics Research Labs
+**February 2026 – May 2026**
+
+- Developed agentic AI applications using Python, LangChain, and LangGraph.
+- Built RAG pipelines with document retrieval, embeddings, and vector search.
+- Implemented agent orchestration, tool calling, and conditional execution.
+- Developed FastAPI APIs for LLM-powered applications.
+- Worked on prompt engineering, AWS deployment, and application testing.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. RAG PDF Question Answering System
+
+<p>
+<a href="https://rag-document-model.streamlit.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-Open_Application-2ea44f?style=for-the-badge" alt="Live Demo"/>
+</a>
+<a href="https://github.com/GaneshAdapnor/RAG-PDF-QA">
+<img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" alt="Source Code"/>
+</a>
+<img src="https://img.shields.io/badge/STATUS-COMPLETED-blue?style=for-the-badge" alt="Completed"/>
+</p>
+
+**Tech Stack:** Python | Streamlit | LangChain | FAISS | Gemini | Sentence Transformers
+
+A completed Retrieval-Augmented Generation application that allows users to upload PDF documents and ask questions with context-aware AI responses.
+
+**Features:**
+- Multi-PDF upload and document extraction.
+- PDF parsing using PyMuPDF, pdfplumber, and PyPDF2.
+- Text chunking and embedding generation.
+- FAISS-based vector similarity search.
+- Gemini-powered contextual question answering.
+- Citation-backed answers and source references.
+- Cached vectorstores and automatic loading.
+
+### 2. Real-Time Object Detection System
+
+<a href="https://github.com/GaneshAdapnor/Object-Detection-YOLO">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github" alt="View Project"/>
+</a>
+
+**Tech Stack:** Python | YOLOv5 | YOLOv8 | TensorFlow | OpenCV
+
+- Developed real-time object and animal detection.
+- Applied CLAHE, Retinex, and Unsharp Mask preprocessing.
+- Worked on detection under challenging lighting conditions.
+- Implemented computer vision-based object detection.
+
+### 3. Sentiment Roast & Compliment Generator
+
+<a href="https://github.com/GaneshAdapnor/Sentiment-Roast-Generator">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-GitHub-181717?style=for-the-badge&logo=github" alt="View Project"/>
+</a>
+
+**Tech Stack:** Python | Streamlit | TextBlob | NLP | gTTS
+
+- Built sentiment classification for positive, negative, and neutral text.
+- Developed dynamic roast and compliment generation.
+- Created 100+ custom tech-themed phrases.
+- Integrated text-to-speech functionality.
+
+---
+
+## 🧠 Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,go,js,html,css" alt="Programming Languages"/>
+</p>
+
+### AI / Machine Learning / Generative AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI and ML"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-222222?style=for-the-badge" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/FAISS-0078D4?style=for-the-badge" alt="FAISS"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Vertex AI"/>
+</p>
+
+**Core Areas:** RAG, Agentic AI, AI Agent Harness Engineering, LLM Orchestration, Prompt Engineering, NLP, Deep Learning, Computer Vision, MCP.
+
+### Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind" alt="Web Development"/>
+</p>
+
+### Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" alt="Databases"/>
+</p>
+
+### Cloud, DevOps & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,vscode,postman" alt="Tools and Platforms"/>
+</p>
+
+**Additional Tools:** FastAPI, CI/CD, Restate, n8n, VSCodium, PyCharm, Google Colab, Jupyter Notebook, Cursor, GitHub Copilot.
+
+---
+
+## 🏆 Certifications
+
+- AWS Cloud Practitioner Essentials — Amazon Web Services (2026)
+- NVIDIA Jetson Nano Certification (2025)
+- Machine Learning Certification (2024)
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=GaneshAdapnor&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in opportunities involving:
+
+- Generative AI and Agentic AI
+- LLM Applications and RAG Systems
+- AI Infrastructure and Automation
+- AI Product Engineering
+- Computer Vision and NLP
+
+<div align="center">
+
 <a href="mailto:gadapnor@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONTACT_ME-Email-2563eb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <a href="https://linkedin.com/in/ganesh-adapnor">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://github.com/GaneshAdapnor">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+<br/><br/>
 
----
+### 💡 Building AI that solves real-world problems.
 
-# 💻 Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:2563eb,100:06b6d4&height=120&section=footer" width="100%" alt="Footer"/>
 
-## 🚀 Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css" />
-</p>
-
-## 🤖 AI / ML
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" />
-<img src="https://img.shields.io/badge/LangChain-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FAISS-008CFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-</p>
-
-## 🌐 Web Development
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,tailwind" />
-</p>
-
-## ⚙️ Tools & Platforms
-<p>
-<img src="https://skillicons.dev/icons?i=git,docker,linux,vscode,postman" />
-</p>
-
----
-
-# 📌 Featured Projects
-
-<p align="center">
-
-<a href="https://github.com/GaneshAdapnor/RAG-PDF-QA">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GaneshAdapnor&repo=RAG-PDF-QA&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/GaneshAdapnor/Object-Detection-YOLO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GaneshAdapnor&repo=Object-Detection-YOLO&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/GaneshAdapnor/Sentiment-Roast-Generator">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=GaneshAdapnor&repo=Sentiment-Roast-Generator&theme=tokyonight&hide_border=true" />
-</a>
-
-</p>
-
----
-
-# 🏆 Achievements & Certifications
-
-- 🎓 NVIDIA Jetson Nano – AI, GPU Computing & Deep Learning (2025)  
-- 🎓 Machine Learning Certification (2024)  
-- 🎓 NPTEL – AI in Industrial & Management Engineering (2025)  
-- 🚀 Built multiple AI/ML & Full-Stack Projects  
-- 📈 Improved ML system performance by 40–45% during internship  
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=GaneshAdapnor&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-    <img height="170" src="https://streak-stats.demolab.com?user=GaneshAdapnor&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GaneshAdapnor&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
-
----
-
-# ✨ Random Dev Quote
-
-<p align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
-
----
-
-# ☕ Support Me
-
-<p align="center">
-<a href="https://buymeacoffee.com/">
-  <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-yellow?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/>
-</a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=120&section=footer"/>
-</p>
+</div>
